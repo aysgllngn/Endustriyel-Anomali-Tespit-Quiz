@@ -27,4 +27,15 @@
 
 ## Benim yaptığım düzenlemeler
 
-<!-- BURAYI KENDİN DOLDUR: kodda neyi değiştirdin, neyi denedin, ne oldu? -->
+Kodların çoğunluğunu Claude yardımıyla yazdım. Projeyi
+Google Colab'da çalıştırıp test ettim. Test değerlerini Claude önerdi:
+
+- Sıcaklık 50, devir 1400, akım 10: NORMAL (hata 0.0026)
+- Sıcaklığı 80 yaptım: ANOMALİ (hata 3.0541)
+- Devri 1050, akımı 14 yaptım: ANOMALİ (hata 1.0911)
+
+Eşik değeri 0.0495. Üçüncü testte değerler tek tek normal aralıktaydı ama
+birbiriyle uyumsuz olduğu için sistem yine anomali dedi.
+
+Karşılaştığım sorun: Colab'da scikit-learn sürümü farklı olduğu için
+InconsistentVersionWarning uyarısı çıktı, ama tahminler çalıştı.
