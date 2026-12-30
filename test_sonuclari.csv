@@ -1,0 +1,9 @@
+﻿Test,Beklenen,Sonuc,Detay,Durum
+Normal çalışma,NORMAL,NORMAL,"hata=0.0026, eşik=0.0495",GEÇTİ
+Aşırı sıcaklık,ANOMALİ,ANOMALİ,"hata=8.7087, eşik=0.0495",GEÇTİ
+Yüksek titreşim,ANOMALİ,ANOMALİ,"hata=9.5964, eşik=0.0495",GEÇTİ
+Negatif motor devri,HATA,HATA,Motor_RPM negatif olamaz: -500.0,GEÇTİ
+Eksik sensör,HATA,HATA,Eksik sensör bilgisi: Pressure,GEÇTİ
+Sayı yerine metin,HATA,HATA,"Current sayı olmalı, girilen değer: 'yüksek'",GEÇTİ
+Tüm sensörler sıfır,HATA,HATA,Bütün sensörler 0 geldi. Makine kapalı ya da sensör bağlantısı kopuk olabilir.,GEÇTİ
+"Aynı sensör, farklı kayıt",AYNI,AYNI,"M-01 hata=0.002645, M-07 hata=0.002645",GEÇTİ
